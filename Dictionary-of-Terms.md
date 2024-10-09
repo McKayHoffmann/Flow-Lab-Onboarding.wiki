@@ -9,7 +9,7 @@ $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \
 > Circulation is a concept that, roughly speaking, measures the rotation of the flow.
 
 
-$ 5+5 $
+$$ 5+5 $$
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 > Definition here
