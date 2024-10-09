@@ -13,7 +13,8 @@
 > Definition here
 
 **- Angle of Attack, _&alpha;_**
-> Definition here
+> Angle between the relative wind and the chord line.
+>> An increase in the angle of attack results in an increase in the lift, but can lead to a stall if the stall angle is met/exceeded.
 
 **- Airfoil Polar**
 > Definition here
@@ -22,16 +23,26 @@
 > Definition here
 
 **- Stall**
-> Definition here
+> Lift suddenly decreases and drag increases due to increasing the angle of attack.
+
+**- Stall Angle**
+> Angle of Attack at which stall occurs.
+
+**- Airfoil Chord Line**
+> A straight line joining the leading and the trailing edge.
 
 **- Airfoil Chord, _c_**
-> Definition here
+> The distance between the leading edge and the trailing edge of an airfoil.
+
+**- Airfoil Camber Line**
+> A line joining the leading and trailing edge that is equidistant from the top and bottom surfaces.
+>> If the camber line is above the chord line, lift is generated upwards. If the camber line is below the chord line, lift is generated downwards.
 
 **- Airfoil Camber**
-> Definition here
+> Distance from the camber line to the chord line.
 
 **- Airfoil Thickness**
-> Definition here
+> The distance from the top surface to the bottom surface of an airfoil.
 
 **- Freestream Velocity, _V<sub>&infin;</sub>_**
 > Definition here
@@ -41,3 +52,9 @@
 
 **- Reynolds Number, _M_**
 > Definition here
+
+**- Pitching Moment **
+> Torque or twisting force on an airfoil caused by the aerodynamic forces acting on it.
+
+**- Center of Pressure**
+> Resultant lift vector (pitching moment is 0)
