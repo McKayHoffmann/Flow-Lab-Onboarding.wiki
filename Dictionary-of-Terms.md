@@ -53,7 +53,7 @@
 **- Reynolds Number, _M_**
 > Definition here
 
-**- Pitching Moment **
+**- Pitching Moment**
 > Torque or twisting force on an airfoil caused by the aerodynamic forces acting on it.
 
 **- Center of Pressure**
