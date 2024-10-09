@@ -1,7 +1,7 @@
 ## Definitions
 
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
-
+_How would this look as a definiton?_
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 
 **- Coefficient of Moment (2D), _c<sub>m</sub>_**
