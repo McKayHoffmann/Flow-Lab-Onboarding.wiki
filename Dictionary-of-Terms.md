@@ -28,18 +28,18 @@
 **- Stall Angle**
 > Angle of Attack at which stall occurs.
 
-**- Airfoil Chord Line**
+**- Chord Line**
 > A straight line joining the leading and the trailing edge.
 
-**- Airfoil Chord, _c_**
+**- Chord, _c_**
 > The distance between the leading edge and the trailing edge of an airfoil.
 
-**- Airfoil Camber Line**
+**- Mean Camber Line**
 > A line joining the leading and trailing edge that is equidistant from the top and bottom surfaces.
 >> If the camber line is above the chord line, lift is generated upwards. If the camber line is below the chord line, lift is generated downwards.
 
-**- Airfoil Camber**
-> Distance from the camber line to the chord line.
+**- Camber**
+> Distance from the camber line to the mean chord line.
 
 **- Airfoil Thickness**
 > The distance from the top surface to the bottom surface of an airfoil.
