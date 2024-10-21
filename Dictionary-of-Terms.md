@@ -3,14 +3,17 @@
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
 > Definition here
 
-**- Circulation**
-> Circulation is a concept that, roughly speaking, measures the rotation of the flow.
-
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 > Definition here
 
 **- Coefficient of Moment (2D), _c<sub>m</sub>_**
 > Definition here
+
+**- Coefficient of Pressure, _C<sub>p</sub>_**
+$C<sub>p</sub>=1-(V/V<sub>2</sub>)^2$
+
+**- Circulation**
+> Circulation is a concept that, roughly speaking, measures the rotation of the flow.
 
 **- Angle of Attack, _&alpha;_**
 > Angle between the relative wind and the chord line.
