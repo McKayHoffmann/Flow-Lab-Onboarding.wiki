@@ -10,7 +10,7 @@
 > Definition here
 
 **- Coefficient of Pressure, _C<sub>p</sub>_**
-> $$C<sub>p</sub>=1-(V/V<sub>&infin;</sub>)^2$$
+> $$C<sub>p</sub>=1-(V/V&infin;)^2$$
 
 **- Circulation**
 > Circulation is a concept that, roughly speaking, measures the rotation of the flow.
