@@ -67,7 +67,7 @@
 > The distance from the top surface to the bottom surface of an airfoil.
 
 **- Freestream Velocity, _V<sub>&infin;</sub>_**
-> Definition here
+> The velocity of a fluid in an undisturbed flow, far away from any boundries or obstacles. In the case of an airfoil, it is the velocity of the fluid before interacting with the airfoil.
 
 **- Dynamic Pressure, _q_**
 > ![image](https://github.com/user-attachments/assets/99650668-b3b1-4635-bf56-b936c46c55e1)
