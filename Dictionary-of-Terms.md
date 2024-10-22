@@ -61,3 +61,5 @@
 
 **- Center of Pressure**
 > Resultant lift vector (pitching moment is 0)
+![image](https://github.com/user-attachments/assets/65dbc9c8-2582-43d0-9ca1-54cd28b3af26)
+
