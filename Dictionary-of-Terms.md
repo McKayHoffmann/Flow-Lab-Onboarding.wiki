@@ -1,7 +1,7 @@
 ## Definitions
 
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
-> $$C<sub>d</sub> = L / ½&rho; V^2 S
+> $$C<sub>d</sub> = L / ½&rho; V<super>2</super>S$$
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 > Definition here
