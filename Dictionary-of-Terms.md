@@ -11,7 +11,10 @@
 ![image](https://github.com/user-attachments/assets/d855a872-d171-46a7-b253-2e8a361cdd91)
 
 **- Coefficient of Moment (2D), _c<sub>m</sub>_**
-> Definition here
+> Used to calculate the pitching moment of an airfoil.
+
+![image](https://github.com/user-attachments/assets/8fbd3396-7bda-4e95-8602-96c9599aa440)
+
 
 **- Coefficient of Pressure, _C<sub>p</sub>_**
 > $$C<sub>p</sub>=1-(V/V&infin;)^2$$
