@@ -60,6 +60,10 @@
 **- Freestream Velocity, _V<sub>&infin;</sub>_**
 > Definition here
 
+**- Dynamic Pressure, _q_**
+> ![image](https://github.com/user-attachments/assets/99650668-b3b1-4635-bf56-b936c46c55e1)
+
+
 **- Reynolds Number, _Re_**
 > Definition here
 
