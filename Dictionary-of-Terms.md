@@ -36,13 +36,19 @@
 
 
 **- Lift Curve Slope**
-> Definition here
+> A region where the coefficient of lift increases linearly as the angle of attack increases.
+
+![image](https://github.com/user-attachments/assets/5edde97c-7701-4380-982b-14900df598a8)
+
 
 **- Stall**
 > Lift suddenly decreases and drag increases due to increasing the angle of attack.
 
 **- Stall Angle**
 > Angle of Attack at which stall occurs.
+
+
+![image](https://github.com/user-attachments/assets/292d8696-5610-494a-8be5-774ad483a46f)
 
 **- Chord Line**
 > A straight line joining the leading and the trailing edge.
