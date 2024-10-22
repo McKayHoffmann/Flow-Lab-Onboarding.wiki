@@ -17,7 +17,7 @@
 
 
 **- Coefficient of Pressure, _C<sub>p</sub>_**
-> 
+> A way to normalize the difference in pressure over a solid body by normalizing it with dynamic pressure.
 
 ![image](https://github.com/user-attachments/assets/47ff9208-b0cb-46a5-b568-7a225d571be8)
 
@@ -30,7 +30,10 @@
 >> An increase in the angle of attack results in an increase in the lift, but can lead to a stall if the stall angle is met/exceeded.
 
 **- Airfoil Polar**
-> Definition here
+> An airfoil polar is a file or diagram that defines the aerodynamic coefficients of an airfoil, or a plot that compares an airfoil's drag and lift.
+
+![image](https://github.com/user-attachments/assets/42200782-3198-489d-83aa-5782207b67f8)
+
 
 **- Lift Curve Slope**
 > Definition here
