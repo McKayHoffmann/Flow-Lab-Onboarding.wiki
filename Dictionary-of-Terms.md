@@ -1,10 +1,14 @@
 ## Definitions
 
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
-> $$C<sub>d</sub> = L / ½&rho; V&(U+00B2)S$$
+> Used to calculate the frictional drag force on an object
+
+![image](https://github.com/user-attachments/assets/474c0e05-1d08-47f6-ad40-91d113af1b71)
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
-> Definition here
+> Used to calculate the lift force of an object.
+
+![image](https://github.com/user-attachments/assets/d855a872-d171-46a7-b253-2e8a361cdd91)
 
 **- Coefficient of Moment (2D), _c<sub>m</sub>_**
 > Definition here
