@@ -74,9 +74,12 @@
 
 
 **- Reynolds Number, _Re_**
-> Definition here
+> A dimensionless number that helps us predict the behavior of fluids. In short, it is the inertial forces / viscous forces. If the inertial forces dominate, we will have a high Reynolds Number and turbulent flow. If the viscous forces dominate, we will have a low Reynolds number and laminar flow. To summarize, high Reynolds Number = Turbulent flow, low Reynolds Number = Laminar Flow. 
 
-**- Reynolds Number, _M_**
+![image](https://github.com/user-attachments/assets/5b8a2b90-3994-4d0f-89d7-a8a7fe0eb775)
+
+
+**- Mach Number, _M_**
 > Definition here
 
 **- Pitching Moment**
