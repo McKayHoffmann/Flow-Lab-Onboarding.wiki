@@ -80,7 +80,13 @@
 
 
 **- Mach Number, _M_**
-> Definition here
+> The speed of an aircraft or airflow in terms of the speed of sound. 
+
+![image](https://github.com/user-attachments/assets/0f340ddf-f641-46d5-b1f1-7e057888d6e9)
+
+
+**- Critical Mach Number**
+> The mach number of the airplane at which the speed of airflow over the wind meets Mach 1 (the speed of sound) but does not exceed it. In other words, the speed of an aircraft at which the airflow over the wings is moving at the speed of sound.
 
 **- Pitching Moment**
 > Torque or twisting force on an airfoil caused by the aerodynamic forces acting on it.
