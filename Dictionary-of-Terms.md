@@ -29,6 +29,9 @@
 > Angle between the relative wind and the chord line.
 >> An increase in the angle of attack results in an increase in the lift, but can lead to a stall if the stall angle is met/exceeded.
 
+![image](https://github.com/user-attachments/assets/f30885cb-c8bf-45f3-bdb2-b6b985c5b145)
+
+
 **- Airfoil Polar**
 > An airfoil polar is a file or diagram that defines the aerodynamic coefficients of an airfoil, or a plot that compares an airfoil's drag and lift.
 
