@@ -3,6 +3,8 @@
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
 > Used to calculate the frictional drag force on an object
 
+![image](https://github.com/user-attachments/assets/474c0e05-1d08-47f6-ad40-91d113af1b71)
+
 **- Skin friction coefficient, _C<sub>f</sub>**
 > The friction caused by viscous airflow passing directly over the wing.
 
@@ -22,9 +24,8 @@
 > Due to skin friction experienced as the air passed over the top of the wing, velocity and energy was lost. The air does not have enough energy to smoothly make the transition from low pressure to high pressure, so it instead seperates from the wing surface. This is called *flow seperation*. This creates the wake and causes by far more drag (pressure drag) than skin friction and is the worse-case scenario. 
 >> Methods have been developed to delay flow seperation. Turbulent air has more energy than laminar air, so some methods purposely create turbulent flow at some point in the wing to give the air more energy and delays flow seperation. This is what vortex generators do on airplanes.
 
+![image](https://github.com/user-attachments/assets/729a3aa7-515f-498f-9b41-ae93f41854b7)
 
-
-![image](https://github.com/user-attachments/assets/474c0e05-1d08-47f6-ad40-91d113af1b71)
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 > Used to calculate the lift force of an object.
