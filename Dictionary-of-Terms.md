@@ -28,6 +28,9 @@
 
 ![image](https://github.com/user-attachments/assets/729a3aa7-515f-498f-9b41-ae93f41854b7)
 
+**- Induced drag/Lift-induced drag/Vortex Drag/Drag due to lift**
+> THe drag caused by lift. According to Newton's 3rd law, as the airplane is forced upwards by the air, the air is forced downwards (which required energy). Therefore some of the energy we spent for lift went into the air and not into our aircraft, and the energy was "wasted". This is unavoidable, which is why it is called induced drag.
+
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
 > Used to calculate the lift force of an object.
