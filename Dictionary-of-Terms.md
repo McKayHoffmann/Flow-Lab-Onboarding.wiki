@@ -22,6 +22,9 @@
 ![image](https://github.com/user-attachments/assets/47ff9208-b0cb-46a5-b568-7a225d571be8)
 
 
+**- Parasitic Drag**
+> The combination of both skin friction drag and pressure drag.
+
 **- Circulation**
 > Circulation is a concept that, roughly speaking, measures the rotation of the flow.
 
