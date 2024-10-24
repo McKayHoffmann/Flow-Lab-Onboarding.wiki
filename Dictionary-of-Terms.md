@@ -3,6 +3,27 @@
 **- Coefficient of Drag (2D), _c<sub>d</sub>_**
 > Used to calculate the frictional drag force on an object
 
+**- Skin friction coefficient, _C<sub>f</sub>**
+> The friction caused by viscous airflow passing directly over the wing.
+
+![image](https://github.com/user-attachments/assets/44f1bd06-3f0c-4b66-83a4-72a06b7d0ca1)
+![image](https://github.com/user-attachments/assets/e13f1552-1250-4905-8bb9-b06287a4137b)
+
+
+**- Pressue drag**
+> The drag caused by a pressure difference in the front of a body and the back of a body. A body moving through high velocity air will cause high pressure at the face of first contact, and a wake will be left behind the body that has low velocity, low pressure air. Air naturally wants to go from high pressure to low, therefore there will be a drag (because this force is moving against us).
+
+**- Wake**
+> An area of low pressure air (which often can circulate) that lags behind a body moving through a fluid due to flow seperation. 
+
+**- Flow seperation**
+> As air moves over the top of the wing, it gains velocity. According to fluid mechanics and Bernoulli's principle, higher velocity means lower pressure. Therefore, there will be a lower pressure across the upper surface of a wing (which makes sense because the different pressures on the bottom and the top of the wing is what creates lift.
+> As this low pressure, high velocity air traverses across the wing it eventually needs to recombine into the freestream velocity air behind the wing. This air is moving slower and has a higher pressure. This means that the air travelling over the top of a wing needs to transition from a high velocity, low pressure environment to a low velocity, high pressure environment. This is called the *pressure gradient* Air always wants to go from high pressure to low pressure, so energy is required to make this transition.
+> Due to skin friction experienced as the air passed over the top of the wing, velocity and energy was lost. The air does not have enough energy to smoothly make the transition from low pressure to high pressure, so it instead seperates from the wing surface. This is called *flow seperation*. This creates the wake and causes by far more drag (pressure drag) than skin friction and is the worse-case scenario. 
+>> Methods have been developed to delay flow seperation. Turbulent air has more energy than laminar air, so some methods purposely create turbulent flow at some point in the wing to give the air more energy and delays flow seperation. This is what vortex generators do on airplanes.
+
+
+
 ![image](https://github.com/user-attachments/assets/474c0e05-1d08-47f6-ad40-91d113af1b71)
 
 **- Coefficient of Lift (2D), _c<sub>l</sub>_**
