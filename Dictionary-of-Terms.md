@@ -20,7 +20,9 @@
 
 **- Flow seperation**
 > As air moves over the top of the wing, it gains velocity. According to fluid mechanics and Bernoulli's principle, higher velocity means lower pressure. Therefore, there will be a lower pressure across the upper surface of a wing (which makes sense because the different pressures on the bottom and the top of the wing is what creates lift.
+
 > As this low pressure, high velocity air traverses across the wing it eventually needs to recombine into the freestream velocity air behind the wing. This air is moving slower and has a higher pressure. This means that the air travelling over the top of a wing needs to transition from a high velocity, low pressure environment to a low velocity, high pressure environment. This is called the *pressure gradient* Air always wants to go from high pressure to low pressure, so energy is required to make this transition.
+
 > Due to skin friction experienced as the air passed over the top of the wing, velocity and energy was lost. The air does not have enough energy to smoothly make the transition from low pressure to high pressure, so it instead seperates from the wing surface. This is called *flow seperation*. This creates the wake and causes by far more drag (pressure drag) than skin friction and is the worse-case scenario. 
 >> Methods have been developed to delay flow seperation. Turbulent air has more energy than laminar air, so some methods purposely create turbulent flow at some point in the wing to give the air more energy and delays flow seperation. This is what vortex generators do on airplanes.
 
