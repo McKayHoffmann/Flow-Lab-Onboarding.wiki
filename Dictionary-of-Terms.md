@@ -134,24 +134,31 @@
 # Vortex Lattice Method
 ## Definitions
 
-** - Wing Span, _b_ **
+**- Wing Span, _b_ **
 > A planar projection of the lateral extent of the wing.
 
-** - Sweep, &Alpha; **
+**- Sweep, &Alpha; **
 > An angle that is usually measured at the quarter-chord line, though sometimes at the leading edge. In simple terms, the angle that the wing is swept back 
 ![sweep-angle-definition-complete-e1584879387238](https://github.com/user-attachments/assets/57028bb7-b3b3-4e6e-92e0-08c027091bae)
 from being orthagonal.
 
-** - Dihedral, &phi; **
+**- Dihedral, &phi; **
 > An angle at which the wing is pulled upwards.
 ![Anhedral-v-dihedral-share-preview](https://github.com/user-attachments/assets/d325611c-44d6-4fd7-8a9d-9dac6eaa88d1)
 
-** - Twist, &theta; **
+**- Twist, &theta; **
 > Wing twist is an aerodynamic feature to adjuct lift distribution along the wing. Twist is usually measured about the quarter chord. Twist is often defined as piecewise linear. Twist can vary along different parts of the wing.
 ![download](https://github.com/user-attachments/assets/b76c5808-57ba-473e-bba0-239574aa8442)
 
-** - Apect Ratio **
+**- Apect Ratio **
 > AR = b<super>2</super> / S<sub>ref</sub>
+![image](https://github.com/user-attachments/assets/22deb771-f4f7-4307-8264-9769249c6d94)
 
+**- Taper ratio**
+> How the tip chord compares to the root chord.
+
+**- Mean aerodynamic chord**
+> A chord-weighted average chord. This can be idealized as the length of the chord of a rectangular wing that has the same area and the same aerodynamic characteristics of the original wing. Wherever the real wing has the same chord as the mean aerodynamic chord is where this hypothetical rectangular wing lies.
+![image](https://github.com/user-attachments/assets/8a0ee5da-0bc7-4284-8946-933f47224142)
 
 
